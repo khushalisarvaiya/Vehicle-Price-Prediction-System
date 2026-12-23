@@ -1,0 +1,1160 @@
+
+/* =========================================================
+   VEHICLE PRICE PREDICTION SYSTEM
+   FINAL MODERN UI DESIGN
+   COLOR THEME: BLUE + LIGHT BLUE + WHITE + NAVY
+   ========================================================= */
+
+
+/* =========================================================
+   ROOT COLORS
+   ========================================================= */
+
+:root {
+
+    --primary: #2563EB;
+    --primary-dark: #1D4ED8;
+    --primary-light: #DBEAFE;
+
+    --secondary: #0EA5E9;
+    --secondary-light: #E0F2FE;
+
+    --navy: #0F172A;
+    --dark: #1E293B;
+
+    --text: #334155;
+    --muted: #64748B;
+
+    --background: #F6F9FC;
+    --card: #FFFFFF;
+
+    --border: #DCE6F1;
+
+    --success: #16A34A;
+    --warning: #F59E0B;
+    --danger: #DC2626;
+
+}
+
+
+/* =========================================================
+   GLOBAL APPLICATION
+   ========================================================= */
+
+.stApp {
+
+    background:
+        linear-gradient(
+            135deg,
+            #F8FBFF 0%,
+            #F1F7FF 50%,
+            #F8FAFC 100%
+        );
+
+    color: var(--text);
+
+    overflow-x: hidden !important;
+}
+
+
+html,
+body,
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"],
+.main {
+
+    background: transparent !important;
+
+    overflow-x: hidden !important;
+}
+
+
+/* =========================================================
+   MAIN CONTENT CONTAINER
+   ========================================================= */
+
+.block-container {
+
+    max-width: 1450px !important;
+
+    padding:
+        2rem
+        2.5rem
+        3rem
+        !important;
+}
+
+
+/* =========================================================
+   STREAMLIT HEADER
+   ========================================================= */
+
+[data-testid="stHeader"] {
+
+    background: transparent !important;
+}
+
+
+/* =========================================================
+   SIDEBAR - LIGHT BLUE
+   ========================================================= */
+
+[data-testid="stSidebar"] {
+
+    background:
+        linear-gradient(
+            180deg,
+            #EAF4FF 0%,
+            #DCEEFF 50%,
+            #D5E9FF 100%
+        ) !important;
+
+    border-right:
+        1px solid #C7DDF5 !important;
+
+    box-shadow:
+        4px 0 18px
+        rgba(37, 99, 235, 0.08) !important;
+}
+
+
+[data-testid="stSidebarContent"] {
+
+    padding-top: 1rem !important;
+}
+
+
+/* =========================================================
+   SIDEBAR TITLE
+   ========================================================= */
+
+.sidebar-title {
+
+    color: #0F2A4A;
+
+    font-size: 1.45rem;
+
+    font-weight: 800;
+
+    letter-spacing: 0.2px;
+
+    margin-bottom: 0.3rem;
+}
+
+
+.sidebar-subtitle {
+
+    color: #54708F;
+
+    font-size: 0.85rem;
+
+    margin-bottom: 1.3rem;
+}
+
+
+.sidebar-divider {
+
+    height: 1px;
+
+    background: #BCD6EF;
+
+    margin: 1rem 0;
+}
+
+
+/* =========================================================
+   SIDEBAR NAVIGATION
+   ========================================================= */
+
+[data-testid="stSidebar"] [role="radiogroup"] {
+
+    gap: 0.45rem !important;
+}
+
+
+[data-testid="stSidebar"]
+[data-testid="stRadio"]
+label {
+
+    background: transparent !important;
+
+    border-radius: 12px !important;
+
+    padding:
+        0.72rem
+        0.8rem
+        !important;
+
+    transition:
+        all 0.25s ease !important;
+
+    cursor: pointer;
+}
+
+
+/* Sidebar Hover */
+
+[data-testid="stSidebar"]
+[data-testid="stRadio"]
+label:hover {
+
+    background:
+        rgba(37, 99, 235, 0.10)
+        !important;
+
+    transform:
+        translateX(4px);
+}
+
+
+/* Sidebar Text */
+
+[data-testid="stSidebar"]
+[data-testid="stRadio"]
+label p {
+
+    color: #294866 !important;
+
+    font-size: 0.94rem !important;
+
+    font-weight: 600 !important;
+}
+
+
+/* Hide Radio Circle */
+
+[data-testid="stSidebar"]
+[data-testid="stRadio"]
+input {
+
+    display: none !important;
+}
+
+
+/* =========================================================
+   PAGE HEADINGS
+   ========================================================= */
+
+.page-title {
+
+    color: #0F172A;
+
+    font-size: 2.2rem;
+
+    font-weight: 800;
+
+    letter-spacing: -0.6px;
+
+    margin-bottom: 0.35rem;
+}
+
+
+.page-subtitle {
+
+    color: var(--muted);
+
+    font-size: 0.98rem;
+
+    margin-bottom: 1.6rem;
+}
+
+
+/* =========================================================
+   SECTION HEADINGS
+   ========================================================= */
+
+.section-title {
+
+    color: #16283D;
+
+    font-size: 1.25rem;
+
+    font-weight: 750;
+
+    margin-bottom: 0.35rem;
+}
+
+
+.section-subtitle {
+
+    color: var(--muted);
+
+    font-size: 0.9rem;
+
+    margin-bottom: 1.2rem;
+}
+
+
+/* Default Headings */
+
+h1,
+h2,
+h3 {
+
+    color: #0F172A !important;
+
+    font-weight: 750 !important;
+}
+
+
+/* =========================================================
+   USER WELCOME CARD
+   ========================================================= */
+
+.user-welcome-card {
+
+    background:
+        linear-gradient(
+            135deg,
+            #1E40AF,
+            #2563EB,
+            #0EA5E9
+        );
+
+    color: white;
+
+    border-radius: 20px;
+
+    padding:
+        1.7rem
+        1.9rem;
+
+    margin-bottom: 1.6rem;
+
+    box-shadow:
+        0 12px 30px
+        rgba(37, 99, 235, 0.18);
+}
+
+
+.user-welcome-title {
+
+    color: #FFFFFF;
+
+    font-size: 1.55rem;
+
+    font-weight: 800;
+}
+
+
+.user-welcome-text {
+
+    color: #E0F2FE;
+
+    font-size: 0.92rem;
+
+    margin-top: 0.35rem;
+}
+
+
+/* =========================================================
+   COMMON CARDS
+   ========================================================= */
+
+.vehicle-form-card,
+.info-card,
+.compare-card,
+.history-container,
+.valuation-card,
+.admin-metric-card {
+
+    background: #FFFFFF;
+
+    border:
+        1px solid #DCE6F1;
+
+    border-radius: 18px;
+
+    padding: 1.5rem;
+
+    margin-bottom: 1rem;
+
+    box-shadow:
+        0 5px 20px
+        rgba(15, 23, 42, 0.05);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+/* Card Hover */
+
+.info-card:hover,
+.compare-card:hover,
+.valuation-card:hover,
+.admin-metric-card:hover {
+
+    transform:
+        translateY(-4px);
+
+    box-shadow:
+        0 14px 30px
+        rgba(37, 99, 235, 0.10);
+}
+
+
+/* =========================================================
+   VEHICLE SUMMARY CARD
+   ========================================================= */
+
+.vehicle-summary-card {
+
+    background:
+        linear-gradient(
+            180deg,
+            #FFFFFF,
+            #F3F8FF
+        );
+
+    border:
+        1px solid #CFE3F8;
+
+    border-radius: 18px;
+
+    padding: 1.5rem;
+
+    height: 100%;
+
+    box-shadow:
+        0 8px 22px
+        rgba(37, 99, 235, 0.06);
+}
+
+
+.vehicle-summary-title {
+
+    color: #1D4ED8;
+
+    font-size: 1.15rem;
+
+    font-weight: 750;
+
+    margin-bottom: 1rem;
+}
+
+
+.vehicle-summary-item {
+
+    color: #475569;
+
+    margin-bottom: 0.7rem;
+
+    padding-bottom: 0.55rem;
+
+    border-bottom:
+        1px dashed #DCE6F1;
+}
+
+
+.vehicle-summary-item strong {
+
+    color: #0F172A;
+}
+
+
+/* =========================================================
+   PREDICTION RESULT CARD
+   ========================================================= */
+
+.prediction-result-card {
+
+    background:
+        linear-gradient(
+            135deg,
+            #0F172A,
+            #1E3A8A,
+            #2563EB
+        );
+
+    color: white;
+
+    border-radius: 20px;
+
+    padding: 2.2rem;
+
+    text-align: center;
+
+    margin-top: 1.3rem;
+
+    box-shadow:
+        0 15px 35px
+        rgba(30, 58, 138, 0.22);
+}
+
+
+.prediction-label {
+
+    color: #BFDBFE;
+
+    font-size: 0.95rem;
+}
+
+
+.prediction-price {
+
+    color: #FFFFFF;
+
+    font-size: 2.6rem;
+
+    font-weight: 800;
+
+    margin: 0.6rem 0;
+}
+
+
+.prediction-description {
+
+    color: #DBEAFE;
+
+    font-size: 0.88rem;
+}
+
+
+/* =========================================================
+   COMPARE VEHICLES
+   ========================================================= */
+
+.compare-card {
+
+    background:
+        linear-gradient(
+            180deg,
+            #FFFFFF,
+            #F8FBFF
+        );
+}
+
+
+.compare-title {
+
+    color: #1D4ED8;
+
+    font-size: 1.2rem;
+
+    font-weight: 750;
+
+    margin-bottom: 1rem;
+
+    padding-bottom: 0.7rem;
+
+    border-bottom:
+        2px solid #DBEAFE;
+}
+
+
+/* =========================================================
+   WINNER CARD
+   ========================================================= */
+
+.winner-card {
+
+    background:
+        linear-gradient(
+            135deg,
+            #ECFDF5,
+            #F0FDF4
+        );
+
+    border:
+        1px solid #86EFAC;
+
+    border-radius: 18px;
+
+    padding: 1.7rem;
+
+    text-align: center;
+
+    margin-top: 1rem;
+}
+
+
+.winner-title {
+
+    color: #166534;
+
+    font-size: 1.2rem;
+
+    font-weight: 800;
+}
+
+
+.winner-text {
+
+    color: #15803D;
+
+    font-size: 1rem;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   DEPRECIATION CARD
+   ========================================================= */
+
+.depreciation-card {
+
+    background:
+        linear-gradient(
+            135deg,
+            #FFF7ED,
+            #FFFBEB
+        );
+
+    border:
+        1px solid #FED7AA;
+
+    border-radius: 18px;
+
+    padding: 1.6rem;
+
+    margin-top: 1rem;
+}
+
+
+.depreciation-title {
+
+    color: #9A3412;
+
+    font-size: 1.15rem;
+
+    font-weight: 750;
+}
+
+
+/* =========================================================
+   ADMIN HEADER
+   ========================================================= */
+
+.admin-header {
+
+    background:
+        linear-gradient(
+            135deg,
+            #0F172A,
+            #1E3A8A,
+            #2563EB
+        );
+
+    border-radius: 20px;
+
+    padding: 1.7rem;
+
+    color: white;
+
+    margin-bottom: 1.5rem;
+
+    box-shadow:
+        0 12px 30px
+        rgba(30, 58, 138, 0.18);
+}
+
+
+.admin-header-title {
+
+    color: #FFFFFF;
+
+    font-size: 1.7rem;
+
+    font-weight: 800;
+}
+
+
+.admin-header-text {
+
+    color: #DBEAFE;
+
+    font-size: 0.92rem;
+}
+
+
+/* =========================================================
+   LOGIN PAGE
+   ========================================================= */
+
+.login-hero-card {
+
+    background:
+        linear-gradient(
+            145deg,
+            #FFFFFF,
+            #F1F7FF
+        );
+
+    border:
+        1px solid #CFE3F8;
+
+    border-radius: 22px;
+
+    padding: 1.7rem;
+
+    box-shadow:
+        0 10px 28px
+        rgba(37, 99, 235, 0.07);
+}
+
+
+.login-form-card {
+
+    background: #FFFFFF;
+
+    border:
+        1px solid #DCE6F1;
+
+    border-radius: 22px;
+
+    padding: 1.8rem;
+
+    box-shadow:
+        0 14px 35px
+        rgba(15, 23, 42, 0.07);
+}
+
+
+.car-heading {
+
+    color: #0F172A;
+
+    font-size: 1.5rem;
+
+    font-weight: 800;
+
+    margin-top: 1.1rem;
+}
+
+
+.car-subtitle {
+
+    color: #64748B;
+
+    font-size: 0.92rem;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   INPUT FIELDS
+   ========================================================= */
+
+[data-testid="stTextInput"] input,
+[data-testid="stNumberInput"] input {
+
+    border:
+        1px solid #CBD5E1 !important;
+
+    border-radius: 11px !important;
+
+    background:
+        #FFFFFF !important;
+
+    color:
+        #0F172A !important;
+
+    transition:
+        all 0.2s ease !important;
+}
+
+
+[data-testid="stTextInput"] input::placeholder,
+[data-testid="stNumberInput"] input::placeholder {
+
+    color:
+        #94A3B8 !important;
+
+    opacity: 1 !important;
+}
+
+
+[data-testid="stTextInput"] input:focus,
+[data-testid="stNumberInput"] input:focus {
+
+    border-color:
+        #2563EB !important;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(37, 99, 235, 0.12)
+        !important;
+}
+
+
+/* =========================================================
+   SELECTBOX
+   ========================================================= */
+
+[data-testid="stSelectbox"] > div > div {
+
+    border:
+        1px solid #CBD5E1 !important;
+
+    border-radius:
+        11px !important;
+
+    background:
+        #FFFFFF !important;
+
+    color:
+        #0F172A !important;
+}
+
+
+/* =========================================================
+   LABELS
+   ========================================================= */
+
+label {
+
+    color:
+        #334155 !important;
+
+    font-weight:
+        650 !important;
+
+    font-size:
+        0.9rem !important;
+}
+
+
+/* =========================================================
+   BUTTONS - COMPACT PROFESSIONAL BLUE
+   ========================================================= */
+
+.stButton > button,
+[data-testid="stFormSubmitButton"] button {
+
+    background:
+        linear-gradient(
+            135deg,
+            #2563EB,
+            #1D4ED8
+        ) !important;
+
+    color:
+        #000000 !important;
+
+    border:
+        none !important;
+
+    border-radius:
+        9px !important;
+
+    font-size:
+        14px !important;
+
+    font-weight:
+        700 !important;
+
+    width:
+        auto !important;
+
+    min-width:
+        100px !important;
+
+    max-width:
+        100% !important;
+
+    height:
+        36px !important;
+
+    min-height:
+        36px !important;
+
+    padding:
+        0.35rem 1rem !important;
+
+    opacity:
+        1 !important;
+
+    transition:
+        all 0.2s ease !important;
+
+    box-shadow:
+        0 3px 10px
+        rgba(37, 99, 235, 0.15)
+        !important;
+}
+
+
+/* BUTTON TEXT */
+
+.stButton > button *,
+[data-testid="stFormSubmitButton"] button * {
+
+    color:
+        #000000 !important;
+
+    font-size:
+        14px !important;
+
+    font-weight:
+        700 !important;
+
+    opacity:
+        1 !important;
+}
+
+
+/* BUTTON HOVER */
+
+.stButton > button:hover,
+[data-testid="stFormSubmitButton"] button:hover {
+
+    background:
+        #1D4ED8 !important;
+
+    transform:
+        translateY(-1px);
+
+    box-shadow:
+        0 5px 12px
+        rgba(37, 99, 235, 0.20)
+        !important;
+}
+
+
+/* BUTTON ACTIVE */
+
+.stButton > button:active,
+[data-testid="stFormSubmitButton"] button:active {
+
+    transform:
+        translateY(0px);
+}
+
+
+/* =========================================================
+   METRIC CARDS
+   ========================================================= */
+
+[data-testid="stMetric"] {
+
+    background:
+        linear-gradient(
+            180deg,
+            #FFFFFF,
+            #F8FBFF
+        );
+
+    border:
+        1px solid #DCE6F1;
+
+    border-radius:
+        16px;
+
+    padding:
+        1.1rem;
+
+    box-shadow:
+        0 4px 14px
+        rgba(15, 23, 42, 0.04);
+
+    transition:
+        all 0.2s ease;
+}
+
+
+[data-testid="stMetric"]:hover {
+
+    transform:
+        translateY(-3px);
+
+    box-shadow:
+        0 10px 24px
+        rgba(37, 99, 235, 0.10);
+}
+
+
+[data-testid="stMetricLabel"] {
+
+    color:
+        #64748B !important;
+
+    font-weight:
+        600 !important;
+}
+
+
+[data-testid="stMetricValue"] {
+
+    color:
+        #0F172A !important;
+
+    font-weight:
+        800 !important;
+}
+
+
+/* =========================================================
+   DATAFRAME
+   ========================================================= */
+
+[data-testid="stDataFrame"] {
+
+    border:
+        1px solid #DCE6F1;
+
+    border-radius:
+        15px;
+
+    overflow:
+        hidden;
+
+    background:
+        white;
+
+    box-shadow:
+        0 4px 15px
+        rgba(15, 23, 42, 0.03);
+}
+
+
+/* =========================================================
+   ALERTS
+   ========================================================= */
+
+[data-testid="stAlert"] {
+
+    border-radius:
+        12px !important;
+}
+
+
+/* =========================================================
+   EXPANDER
+   ========================================================= */
+
+[data-testid="stExpander"] {
+
+    border:
+        1px solid #DCE6F1 !important;
+
+    border-radius:
+        14px !important;
+
+    background:
+        #FFFFFF !important;
+}
+
+
+/* =========================================================
+   TABS
+   ========================================================= */
+
+[data-testid="stTabs"] button {
+
+    color:
+        #64748B !important;
+
+    font-weight:
+        650 !important;
+}
+
+
+[data-testid="stTabs"] button[aria-selected="true"] {
+
+    color:
+        #2563EB !important;
+
+    font-weight:
+        750 !important;
+}
+
+
+/* =========================================================
+   DIVIDER
+   ========================================================= */
+
+hr {
+
+    border:
+        none !important;
+
+    border-top:
+        1px solid #DCE6F1 !important;
+
+    margin:
+        1.5rem 0 !important;
+}
+
+
+/* =========================================================
+   SCROLLBAR
+   ========================================================= */
+
+::-webkit-scrollbar {
+
+    width: 8px;
+}
+
+
+::-webkit-scrollbar-track {
+
+    background:
+        #F1F5F9;
+}
+
+
+::-webkit-scrollbar-thumb {
+
+    background:
+        #93C5FD;
+
+    border-radius:
+        10px;
+}
+
+
+::-webkit-scrollbar-thumb:hover {
+
+    background:
+        #60A5FA;
+}
+
+
+/* =========================================================
+   RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .block-container {
+
+        padding:
+            1.3rem
+            1rem
+            2rem
+            !important;
+    }
+
+
+    .page-title {
+
+        font-size:
+            1.7rem;
+    }
+
+
+    .prediction-price {
+
+        font-size:
+            2rem;
+    }
+
+
+    .user-welcome-card {
+
+        padding:
+            1.3rem;
+    }
+
+
+    .login-form-card,
+    .login-hero-card {
+
+        padding:
+            1.2rem;
+    }
+}
